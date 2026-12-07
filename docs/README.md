@@ -16,3 +16,4 @@
 이 저장소의 기존 문서 인덱스와 생성 규칙이 있으면 그 규칙을 우선하며, 기존 파일을 덮어쓰지 않습니다.
 
 - 2026-09-09 성능·안정성: [분석](runtime-resilience-20260909-analysis.md), [설계](runtime-resilience-20260909-design.md), [작업](runtime-resilience-20260909-tasks.md)
+- 2026-12-07 요약 집계 캐시: [분석](summary-aggregate-cache-20261207-analysis.md), [설계](summary-aggregate-cache-20261207-design.md), [작업](summary-aggregate-cache-20261207-tasks.md)
